@@ -1,5 +1,5 @@
 def solution(A: list[int]) -> int:
-    n = len(A) #Gets the total number of elements in the aray
+    n = len(A) #Gets the total number of elements in the array
 
     if n < 3:
         return 0 #A triplet needs at least 3 elements
